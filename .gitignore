@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# macOS
+.DS_Store
+
+# Virtual envs
+.venv/
+
+# Large/model artifacts
+.deepface/
+weights/
+data/
+outputs/

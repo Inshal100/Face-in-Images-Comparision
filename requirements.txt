@@ -1,0 +1,10 @@
+streamlit
+tensorflow
+opencv-python
+numpy
+pillow
+requests
+insightface
+onnxruntime
+deepface
+retina-face
